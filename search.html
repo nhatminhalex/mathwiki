@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css"></head>
+<body class="container">
+    <nav><ul><li><a href="/wiki/Home"><strong>Back to Wiki</strong></a></li></ul></nav>
+    <h1>Search Results</h1>
+
+    {{range $category, $results := .Content}}
+        <section>
+            <h3>Section: {{$category}}</h3>
+            <ul>
+                {{range $results}}
+                <li>
+                    <a href="/wiki/{{.Title}}">{{.Title}}</a> 
+                    <small>(Score: {{.Score}})</small>
+                </li>
+                {{end}}
+            </ul>
+        </section>
+    {{else}}
+        <p>No results found for your query.</p>
+    {{end}}
+</body>
+</html>

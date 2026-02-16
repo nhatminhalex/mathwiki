@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css"></head>
+<body class="container">
+    <h1>Editing: {{.Title}}</h1>
+    <form action="/save/{{.Title}}" method="POST">
+        <textarea name="content" style="height:400px; font-family:monospace;">{{.Content}}</textarea>
+        <button type="submit">Save Article</button>
+    </form>
+    <a href="/wiki/{{.Title}}">Cancel</a>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - MathWiki</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+</head>
+<body class="container" style="max-width:400px; padding-top:100px;">
+    <article>
+        <header><strong>Login</strong></header>
+        <form method="POST" action="/login">
+            <label for="user">Username</label>
+            <input type="text" id="user" name="user" placeholder="admin" required>
+            
+            <label for="pass">Password</label>
+            <input type="password" id="pass" name="pass" placeholder="password123" required>
+            
+            <button type="submit">Sign In</button>
+        </form>
+        <footer>
+            <small><a href="/wiki/Home">Back to Home</a></small>
+        </footer>
+    </article>
+</body>
+</html>
